@@ -19,8 +19,8 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"> About Me
 
-- I’m currently working on **Full Stack Web Applications**
-- Ask me about **React, Node.js, Express.js, MongoDB & JavaScript**
+- I’m currently working on **Building a Real World Website Which Help Students For Placement**
+- Ask me about **Full Stack Development and Cybersecurity**
 - Open to **Collaborations & Open Source Projects**
 - Reach me at **badalpujhari84@gmail.com**
 - Fun fact: **I love turning ideas into reality through code.**
